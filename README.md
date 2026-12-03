@@ -1,41 +1,45 @@
 # My Notes
 
-A lightweight browser-based note-taking web application built with vanilla HTML, CSS, and JavaScript using `localStorage` for client-side persistence.
+A lightweight, dark-themed note-taking web application built with vanilla HTML, CSS, and JavaScript using `localStorage` for client-side persistence.
 
-> **Note:** This repository is initialized from an existing upstream project template for further development.
+## Tech Stack
 
----
+- **HTML5** — Page structure and note input form
+- **CSS3** — Dark theme (`#282b35`) and responsive flex-wrap card layout
+- **JavaScript (ES6)** — DOM manipulation, event handling, and `localStorage` persistence
 
 ## Features
 
-- **Create Notes:** Enter a note title and body text, then click **Add** to save.
-- **Default Title Fallback:** Leaves the title blank? It automatically displays as **Note**.
-- **Empty-Note Validation:** Prevents saving an empty note body with an alert prompt (`"Add your note"`).
-- **Persistent Client-Side Storage:** Saves notes in browser `localStorage` under the `"notes"` key so notes remain after refreshing or reopening the page.
-- **Delete Notes:** Remove individual notes with the **Delete** button on each card.
-
----
+- **Create Notes:** Add a note with an optional title and body text.
+- **Default Title Fallback:** Automatically labels untitled notes as **Note**.
+- **Input Validation:** Alerts `"Add your note"` if you try to save a note with an empty body.
+- **Persistent Storage:** Saves all notes in browser `localStorage` under the `"notes"` key so they persist across page reloads.
+- **Delete Notes:** Remove any note card individually using its **Delete** button.
 
 ## Project Structure
 
 ```text
 My-notes/
-├── index.html    # Page markup and note input/list containers
-├── style.css     # Dark-themed layout and note card styling
-├── script.js     # Note creation, deletion, and localStorage rendering
-├── .gitignore    # Ignores environment and OS/editor files
-└── README.md
+├── index.html    # App markup, title/note inputs, and notes container
+├── style.css     # Dark theme styling and note card layout
+├── script.js     # Note creation, rendering, deletion, and localStorage logic
+├── .gitignore    # Ignored environment and OS/editor files
+└── README.md     # Project documentation
 ```
 
----
-
-## Setup & Running Locally
+## Getting Started
 
 No build tools or package dependencies are required.
 
-1. Clone or open the `My-notes` directory.
-2. Open `index.html` directly in any modern web browser, **or** serve the folder locally:
+1. Clone the repository:
    ```bash
-   npx serve .
+   git clone https://github.com/DheerajKumar6647/My-notes.git
+   cd My-notes
    ```
-   (or use the VS Code Live Server extension).
+2. Run the app:
+   - Open `index.html` directly in your browser, **or**
+   - Serve the directory locally:
+     ```bash
+     npx serve .
+     ```
+     (or use the **Live Server** extension in VS Code).
